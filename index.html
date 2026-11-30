@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoIW Symposium | 共創の未来を考える</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Helvetica Neue", "Yu Gothic", sans-serif;
+      color: #202b3a;
+      background: #f7f8fa;
+      line-height: 1.8;
+    }
+
+    header {
+      background: #14243a;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 13px;
+    }
+
+    nav a:hover {
+      color: #b9d8e8;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #14243a, #31536c);
+      color: white;
+      padding: 105px 8%;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: #b9d8e8;
+      letter-spacing: 3px;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 54px);
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: #e0e8ef;
+    }
+
+    .hero-label {
+      display: inline-block;
+      border: 1px solid #a8c4d4;
+      padding: 8px 22px;
+      margin-top: 32px;
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-title span {
+      color: #64849a;
+      font-size: 12px;
+      letter-spacing: 3px;
+    }
+
+    .section-title h2 {
+      font-size: 30px;
+      margin-top: 8px;
+    }
+
+    .about {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about p {
+      color: #536171;
+      font-size: 16px;
+    }
+
+    .themes {
+      background: #edf1f5;
+    }
+
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    .theme-card {
+      background: white;
+      padding: 28px;
+      border-radius: 8px;
+      border-top: 4px solid #64849a;
+    }
+
+    .theme-card .number {
+      color: #64849a;
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .theme-card h3 {
+      font-size: 19px;
+      margin: 14px 0;
+    }
+
+    .theme-card p {
+      font-size: 14px;
+      color: #657181;
+    }
+
+    .program {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .program-box {
+      background: white;
+      border: 1px solid #dce2e8;
+      border-radius: 8px;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .program-box p {
+      color: #536171;
+    }
+
+    .info {
+      background: #edf1f5;
+    }
+
+    .info-list {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      border-radius: 8px;
+      padding: 25px 35px;
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      padding: 15px 0;
+      border-bottom: 1px solid #e4e8ec;
+      gap: 15px;
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+    }
+
+    .info-row strong {
+      color: #31536c;
+    }
+
+    .message {
+      text-align: center;
+      background: #14243a;
+      color: white;
+      padding: 65px 8%;
+    }
+
+    .message h2 {
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    .message p {
+      color: #d5e0e9;
+    }
+
+    footer {
+      background: #0d1929;
+      color: #bdc9d4;
+      text-align: center;
+      padding: 25px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        text-align: center;
+      }
+
+      nav a {
+        margin: 0 8px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 75px 6%;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+
+      .theme-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .info-list {
+        padding: 18px;
+      }
+
+      .info-row {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">CoIW SYMPOSIUM</div>
+    <nav>
+      <a href="#about">ABOUT</a>
+      <a href="#themes">THEMES</a>
+      <a href="#program">PROGRAM</a>
+      <a href="#info">INFO</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="eyebrow">CO-INNOVATION WORKS</div>
+      <h1>AI時代の共創を、<br>これからの組織の力に。</h1>
+      <p>
+        人と人、そしてAIが共に考え、未来をつくる。<br>
+        新しい働き方と組織の可能性を探る研究発表シンポジウム。
+      </p>
+      <div class="hero-label">RESEARCH PRESENTATION SYMPOSIUM</div>
+    </div>
+
+    <section id="about">
+      <div class="section-title">
+        <span>ABOUT</span>
+        <h2>このシンポジウムについて</h2>
+      </div>
+      <div class="about">
+        <p>
+          AIの進化によって、私たちの働き方や組織のあり方は
+          大きく変わろうとしています。
+          これからの時代に求められるのは、
+          一人ひとりの知性や個性を生かしながら、
+          多様な人々が共に価値を生み出すことではないでしょうか。
+          <br><br>
+          本シンポジウムでは、共創や対話、AIとの協働をテーマに、
+          これからの組織と社会の可能性について考えます。
+        </p>
+      </div>
+    </section>
+
+    <section class="themes" id="themes">
+      <div class="section-title">
+        <span>KEY THEMES</span>
+        <h2>研究テーマ</h2>
+      </div>
+
+      <div class="theme-grid">
+        <div class="theme-card">
+          <div class="number">01 / DIALOGUE</div>
+          <h3>対話から生まれる共創</h3>
+          <p>
+            異なる考え方や価値観を持つ人々が、
+            対話を通じて新しいアイデアを生み出す可能性。
+          </p>
+        </div>
+
+        <div class="theme-card">
+          <div class="number">02 / AI & HUMAN</div>
+          <h3>AIと人間の協働</h3>
+          <p>
+            AIを単なる道具としてではなく、
+            新しい知性や発想を広げる存在として捉える。
+          </p>
+        </div>
+
+        <div class="theme-card">
+          <div class="number">03 / FUTURE</div>
+          <h3>これからの組織のあり方</h3>
+          <p>
+            自律と相互責任を大切にしながら、
+            一人ひとりが力を発揮できる組織を考える。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="program">
+      <div class="section-title">
+        <span>PROGRAM</span>
+        <h2>当日のプログラム</h2>
+      </div>
+      <div class="program">
+        <div class="program-box">
+          <p>
+            研究発表・事例紹介・参加者との意見交換などを予定しています。
+            <br>
+            詳細なプログラムは決まり次第掲載します。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="info" id="info">
+      <div class="section-title">
+        <span>INFORMATION</span>
+        <h2>開催概要</h2>
+      </div>
+      <div class="info-list">
+        <div class="info-row">
+          <strong>開催日時</strong>
+          <span>決まり次第掲載</span>
+        </div>
+        <div class="info-row">
+          <strong>開催場所</strong>
+          <span>決まり次第掲載</span>
+        </div>
+        <div class="info-row">
+          <strong>参加費</strong>
+          <span>決まり次第掲載</span>
+        </div>
+        <div class="info-row">
+          <strong>主催</strong>
+          <span>株式会社 Co-Innovation Works（CoIW）</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="message">
+      <h2>共に考え、共に未来をつくる。</h2>
+      <p>Co-Innovation Works</p>
+    </div>
+  </main>
+
+  <footer>
+    © Co-Innovation Works
+  </footer>
+
+</body>
+</html>
